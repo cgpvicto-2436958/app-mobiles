@@ -1,0 +1,3 @@
+[submodule "react-native-docker-android"]
+	path = react-native-docker-android
+	url = https://github.com/Apps-Mobiles-2-Victo/react-native-docker-android.git
